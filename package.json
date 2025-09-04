@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "lucide-react": "^0.542.0",
+    "ol": "^10.6.1"
+  }
+}
